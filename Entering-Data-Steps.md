@@ -16,4 +16,7 @@ When I enter data
      | Field    | Value       |
      | My Field | Hello World |
 ```
+
+##  Special Characters
+In some cases you may need to enter data that matches the format of a token `{{TAB}}`. To do so, simply double the curly braces and the content will be treated as entered.
  
