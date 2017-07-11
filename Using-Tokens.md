@@ -30,6 +30,9 @@ Similar to other actions *token name* corresponds with the name of the token you
 When I set token MyToken with the value of Customer ID
 ```
 
+### Special Characters ###
+In some cases you may need to enter data that matches the format of a token `{{TAB}}`. To do so, simply double the curly braces and the content will be treated as entered.
+
 ### Verifying Data With Tokens ###
 
 Similarly, when you need check this value during [[verification|Verifying Steps]], you can use a token to specify the value you wish to check. It is applied to the rule in the same way as a static value would be applied. The same token syntax applies to parameters in [[navigation|Navigation Steps]] steps.
