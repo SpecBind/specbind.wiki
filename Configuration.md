@@ -33,6 +33,7 @@ The following example shows all possible configuration options with their defaul
                     ensureCleanSession="false"
 					pageLoadTimeout="00:00:30"
                     reuseBrowser="false"
+                    createScreenshotAfterScenario="true"
                     validateWebDriver="true"
                     waitForPendingAjaxCallsVia="none" >
 		<settings>
@@ -114,6 +115,11 @@ This section can be used to define which back-end provider is being used to link
         <td>true/false (false)</td>
         <td>Indicates whether or not the same browser should be reused during tests.</td>
     </tr>
+    <tr>
+        <td>createScreenshotAfterScenario</td>
+        <td>true/false (false)</td>
+        <td>Indicates whether or not to create a screenshot of the final step on successful scenarios. <b>New in 2.0</b></td>
+    </tr>
 	<tr>
         <td>settings</td>
         <td>Name/Value elements that define custom settings for the driver to pick up.</td>
@@ -142,9 +148,10 @@ Each driver has its own supported browsers and the list below is subject to chan
 | FireFox | Yes      | Yes         |
 | Safari  | No       | Yes         |
 | Edge    | No       | Yes         |
-| Android | No       | Remote Only |
-| iPhone  | No       | Remote Only |
-| iPad    | No       | Remote Only |
+| ChromeHeadless | No       | Yes **(New 2.0)** |
+| Android | No       | No **(Removed 2.0)** |
+| iPhone  | No       | No **(Removed 2.0)** |
+| iPad    | No       | No **(Removed 2.0)** |
 
 
 ### Driver Settings
