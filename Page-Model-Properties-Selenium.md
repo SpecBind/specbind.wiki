@@ -27,6 +27,7 @@ Properties can all be represented as public get/set automatic properties, since 
 | Title | Not Supported | - |
 | Type | Matches by the type attribute of an HTML input control | Input elements, Requires TagName |
 | Url | Matches by the URL of the element | Image, Hyperlink, Requires TagName |
+| XPath | Matches complex or custom elements by their XPath lookup | All, **New 2.0** |
 
 Selenium also provided a similar attribute named *FindByAttribute* in their support assembly. SpecBind respects the existence of these tags to support pages created before SpecBind and will remove any duplicate locators.
 
