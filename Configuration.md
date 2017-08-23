@@ -24,7 +24,7 @@ The following example shows all possible configuration options with their defaul
 <specBind>
     <application startUrl="{application URL}" retryValidationUntilTimeout="false" waitForStillElementBeforeClicking="false">
         <excludedAssemblies>
-            <assembly name="MyCoolApp, Version=1.2.3.0, Culture=neutral, PublicKeyToken=null" />
+            <add name="MyCoolApp, Version=1.2.3.0, Culture=neutral, PublicKeyToken=null" />
         </excludedAssemblies>
     </application>
     <browserFactory provider="{provider assembly name}" 
