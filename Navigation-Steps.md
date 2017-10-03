@@ -42,6 +42,21 @@ This may also apply to a scenario where you want to change focus to a dialog or 
 
 The \<property name\> parameter maps to a property on the current page that will return the HTML element that is the root of that dialog. This is to support most modern dialog design where the dialog is a HTML element within the page.
 
+#### Waiting for a page
+At times you may need to wait for a page become the URL (i.e. Login, Redirect etc.) In this scenario you can use the following:
+
+| Verb | Action |
+|------|--------|
+| Given | I waited for the \<page name\> page |
+| When, Then | I wait for the \<page name\> page |
+
+This will wait the default timeout for that page to become the active URL. You can also specify the timeout if you need more or less time:
+
+| Verb | Action |
+|------|--------|
+| Given | I waited <count> seconds for the \<page name\> page |
+| When, Then | I wait <count> seconds for the \<page name\> page |
+
 ### Selecting Items in a List
 
 In the same way you may need to dig into a list on the page to enter data or click an item. Two steps are available to switch from the page context to the context of an item from the list.
