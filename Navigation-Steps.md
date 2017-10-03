@@ -54,8 +54,8 @@ This will wait the default timeout for that page to become the active URL. You c
 
 | Verb | Action |
 |------|--------|
-| Given | I waited <count> seconds for the \<page name\> page |
-| When, Then | I wait <count> seconds for the \<page name\> page |
+| Given | I waited \<count\> seconds for the \<page name\> page |
+| When, Then | I wait \<count\> seconds for the \<page name\> page |
 
 ### Selecting Items in a List
 
