@@ -43,7 +43,7 @@ The following example shows all possible configuration options with their defaul
 </specBind>
 ```
 ### Configuration Elements
-#### `<appliction>`
+#### `<application>`
 This section can be used to define specific settings for the application to use when it begins testing.
 
 <table>
