@@ -102,7 +102,7 @@ using SpecBind.Selenium;
 namespace My.Application
 {
 	[PageNavigation("/products")]
-	public class ProductsPage:HtmlDocument
+	public class ProductsPage
 	{
 		public string LoginError
 		{
