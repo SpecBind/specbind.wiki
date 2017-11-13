@@ -37,6 +37,7 @@ namespace My.Application
 		[ElementLocator(Id = "productList")]
 		public IElementList<HtmlDiv, ProductItemDiv> ErrorsPanel { get; set; }
 
+		[ElementLocator(Id = "productItem")]
 		public class ProductItemDiv : HtmlDiv
 		{
 			public ProductItemDiv(UITestControl parent):base(parent)
@@ -67,6 +68,7 @@ namespace My.Application
 		[ElementLocator(Id = "productList")]
 		public IElementList<IWebElement, ProductItemDiv> ErrorsPanel { get; set; }
 
+		[ElementLocator(Id = "productItem")]
 		public class ProductItemDiv : WebElement
 		{
 			public ProductItemDiv(ISearchContext parent):base(parent)
@@ -80,4 +82,4 @@ namespace My.Application
 }
 ```
 
-Note that the element locator attribute on the parent property matches the ID of the list element and that the first generic type matches the list container data type, which in this case is a DIV. The second type is a private class that represents which exposes properties of each individual list item. This can be any item needed for selection, data entry or validation.
+Note that the element locator attribute on the parent property matches the ID of the list element and that the first generic type matches the list container data type, which in this case is a DIV. The second type is a class that represents which exposes properties of each individual list item. This can be any item needed for selection, data entry or validation.
