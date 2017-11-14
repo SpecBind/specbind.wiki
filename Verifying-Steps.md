@@ -5,7 +5,7 @@ The final key part of the process is verifying that what you expect to see on th
 | Verb | Action |
 |------|--------|
 | Given | I saw \<validation table\> |
-| When | I see \<validation table\> |
+| Then| I see \<validation table\> |
 
 The *validation table* is a SpecFlow table that consists of three columns; *Field*, *Rule* and *Value*. Similar to data entry steps the *Field* column defines the field name to locate as a [[property|Page Model Properties]] and the *Value* column is the value to check. The *Rule* column determines the type of validation to perform on the field. The *Value* column is the expected value to check for. It also drives how the expected and actual values are compared. 
 
@@ -53,7 +53,7 @@ Similar to validating fields, lists or grids of items need to be validated for c
 | Verb | Action |
 |------|--------|
 | Given | I saw \<field name\> list \<rule\> \<validation table\> |
-| When | I see \<field name\> list \<rule\> \<validation table\> |
+| Then| I see \<field name\> list \<rule\> \<validation table\> |
 
 In this case *field name* indicates the [[property|Page Model Properties]] that represents the table and *rule* is the evaluation applied on the list. Not that while the validation table is the same as in validating fields, The field names map to the column or field values in the list. In order for the list rule to be valid, all field evaluations must succeed.
 
@@ -77,7 +77,7 @@ Sometimes it may be necessary to count the number of items in a list. The follow
 | Verb | Action |
 |------|--------|
 | Given | I saw \<field name\> list contains \<rule\> \<count\> items |
-| When | I see \<field name\> list contains \<rule\> \<count\> items |
+| Then| I see \<field name\> list contains \<rule\> \<count\> items |
 
 In this case *field name* indicates the [[property|Page Model Properties]] that represents the table and *rule* is the evaluation applied on the list (see below). *count* is the row count value to compare to. The available evaluation rules are:
 
