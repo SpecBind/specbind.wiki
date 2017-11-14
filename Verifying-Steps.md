@@ -43,6 +43,10 @@ Using those data types, the following rules come with the framework for analysis
 | Disabled | Same as *Not Enabled* |
 | Is Not Enabled | Same as *Not Enabled* |
 
+**Note: Begging in 2.1 values such as true or false provided to Enabled or Disabled rules are ignored. This means if you want to check that something is enabled use Enabled, if you want to check disabled use Disabled.**
+
+Also note that Selenium can only check enabled or disabled state on input elements and radio boxes. For more information see this post: https://stackoverflow.com/a/26212504/90287
+
 Data types are converted to match the field type as well as the system attempting to force a rule match on a field if possible. If the rule is incompatible with the field type a validation exception will be thrown for the step. The fields are checked in the order defined by in the table.
 
 ### Validating Lists ###
