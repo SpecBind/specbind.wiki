@@ -6,7 +6,7 @@ All validation rules derive from the *IValidationComparer* interface. This inter
 
 | Field Type | Name | Description |  
 |------------|------|-------------|   
-| Property | IsDefault | Defines wither this rule should be used if it doesn't match any other rules. This should be false by default.|  
+| Property | IsDefault | Defines whether this rule should be used if it doesn't match any other rules. This should be false by default.|  
 | Property | RuleKeys | The rule values to match from the table that this rule processes. These should be lower case, without spaces, and not contain any filler word like "is", "the" etc. |  
 | Method | Compare | Performs the comparison, passing in the property, expected value and actual value. |  
 
