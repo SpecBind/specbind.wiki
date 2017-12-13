@@ -43,7 +43,7 @@ Using those data types, the following rules come with the framework for analysis
 | Disabled | Same as *Not Enabled* |
 | Is Not Enabled | Same as *Not Enabled* |
 
-**Note: Begging in 2.1 values such as true or false provided to Enabled or Disabled rules are ignored. This means if you want to check that something is enabled use Enabled, if you want to check disabled use Disabled.**
+**Note: Beginning in 2.1 values such as true or false provided to Enabled or Disabled rules are ignored. This means if you want to check that something is enabled use Enabled, if you want to check disabled use Disabled.**
 
 Also note that Selenium can only check enabled or disabled state on input elements and radio boxes. For more information see this post: https://stackoverflow.com/a/26212504/90287
 
