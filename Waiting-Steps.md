@@ -63,6 +63,12 @@ This will wait the default timeout for that page to become the active URL. You c
 | When | I wait \<seconds\> seconds for \<property name\> to become enabled |
 | Then | I wait \<seconds\> seconds for \<property name\> to become enabled | 
 
+The example below shows waiting for Checkout to become enabled:
+
+```Cucumber
+Given I waited for Checkout to become enabled
+``` 
+
 **Check to see if an element is disabled**
 
 | Verb | Action |
@@ -90,12 +96,6 @@ This will wait the default timeout for that page to become the active URL. You c
 | Given | I waited for \<property name\> to contain items |
 | When | I wait for \<property name\> to contain items |
 | Then | I wait for \<property name\> to contain items | 
-
-The example below shows waiting for Checkout to become enabled:
-
-```Cucumber
-Given I waited for Checkout to become enabled
-``` 
 
 **Check to see if ajax calls are completed**
 
