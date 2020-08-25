@@ -135,6 +135,6 @@ If you want to validate a property of an element, you don't need to create a pro
 ``` C#
 
     [ElementLocator(Id = "loginLink")]
-    [VirtualProperty(Attribute="href" Name="LogOnUrl")]
+    [VirtualProperty(Attribute="href", Name="LogOnUrl")]
     public IWebElement LogOn { get; set; }
 ```
